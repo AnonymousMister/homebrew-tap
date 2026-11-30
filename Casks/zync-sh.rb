@@ -1,6 +1,6 @@
 cask "zync-sh" do
-  version "2.41.2"
-  sha256 "075fc22a785ae15efeab1d6fb2ee22fd9c1191bcb7bb44ea990dffb643cb461d"
+  version "2.41.3"
+  sha256 "384cfe5ada27a6d9f822f584334793ed8e65937cb5d9d060539a63a58ed6b8aa"
 
   url "https://github.com/zync-sh/zync/releases/download/v#{version}/zync_#{version}_aarch64.dmg"
   name "Zync"
