@@ -1,6 +1,6 @@
 cask "wechat-universal" do
-  version "4.2.1.4,270596"
-  sha256 "0b00aa99fb098344815b9e2e22b67ddae88b8e61219c79e50904b6d7fa61e69d"
+  version "4.2.1.13,270605"
+  sha256 "5d3df28ecbd40cb636dc64bcfb15f40344175d991da4fa6c9f23355504ebc486"
 
   url "https://github.com/AnonymousMister/homebrew-tap/releases/download/wechat-universal-v#{version.csv.first}_#{version.csv.second}/xWeChatMac_universal_#{version.csv.first}_#{version.csv.second}.dmg"
   name "WeChat Universal (Plugin Supported)"

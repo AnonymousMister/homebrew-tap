@@ -1,6 +1,6 @@
 cask "x1a0he-wechat-plugin" do
-  version "2.16.0"
-  sha256 "829f80756fae10199f539f85d8fcc9891b2d0ea0edd9b50e636d51ce032069cc"
+  version "2.17.1"
+  sha256 "8f1275a759a05dc4d07565058e52877e437f7da452c5ea6ce90bfb705f8187e1"
 
   url "https://github.com/AnonymousMister/homebrew-tap/releases/download/x1a0he-wechat-plugin-v#{version}/X1a0HeWeChatPlugin.pkg"
   name "X1a0He WeChat Plugin"
