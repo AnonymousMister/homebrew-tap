@@ -1,6 +1,6 @@
 cask "xiaoheiribao" do
-  version "1.8.7"
-  sha256 "c7fcef6271fe86b2dd871c961f2e24302fb8ba1d6e2b9b676d5336b6b40c9c5a"
+  version "1.8.9"
+  sha256 "41f16a84ed10dee9fd466faa3bf2c2e1ae41c77b6166d28428ff55dbffbf07a6"
 
   url "https://github.com/shjiyue/xiaoheiribao/releases/download/v#{version}/XiaoheiDailyAssistant-#{version}-mac-arm64.dmg.zip"
   name "XiaoHei Daily Assistant"
